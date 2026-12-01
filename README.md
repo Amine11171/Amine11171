@@ -24,7 +24,7 @@
 
 - **[UpcycleConnect](https://github.com/Amine11171/PA2-UpcycleConnect)** — Projet annuel ESGI : infrastructure de 6 sites sous EVE-NG (VLAN, cluster HA OPNsense / pfSense, VPN, OSPF, Active Directory) et plan de reprise d'activité.
 - **TechNova** — Infrastructure Linux : RAID 1 avec test de panne, DNS bind9, nginx en HTTPS, pare-feu, sauvegardes automatisées et supervision.
-- **Fight World Arena** — Site web réalisé de A à Z en PHP, JavaScript et MySQL, mis en production sur un serveur OVH.
+- **[Fight World Arena](https://github.com/Amine11171/fight-world-arena)** — Site web réalisé de A à Z en PHP, JavaScript et MySQL, mis en production sur un serveur OVH.
 - **Application full stack conteneurisée** — nginx, API REST Flask et MySQL orchestrés avec Docker Compose.
 - **Machine learning** — Prédiction de prix de smartphones avec un modèle Random Forest en Python.
 - **[CV en ligne](https://github.com/Amine11171/cv)** — Mon CV en HTML, CSS et JavaScript, sans framework.
