@@ -27,6 +27,7 @@
 - **[Fight World Arena](https://github.com/Amine11171/fight-world-arena)** — Site web réalisé de A à Z en PHP, JavaScript et MySQL, mis en production sur un serveur OVH.
 - **Application full stack conteneurisée** — nginx, API REST Flask et MySQL orchestrés avec Docker Compose.
 - **Machine learning** — Prédiction de prix de smartphones avec un modèle Random Forest en Python.
+- **[Babyfoot Miniature](https://github.com/Amine11171/babyfoot-c)** — Jeu en C dans le terminal : affichage en couleurs, clavier en temps réel, IA pour le mode boss.
 - **[CV en ligne](https://github.com/Amine11171/cv)** — Mon CV en HTML, CSS et JavaScript, sans framework.
 
 ## 🎓 Certifications
